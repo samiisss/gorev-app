@@ -32,7 +32,7 @@ export default function App() {
   const sil = (id: number) => setGorevler(gorevler.filter((g) => g.id !== id));
 
   return (
-    <SafeAreaView style={styles.kap}>
+    <SafeAreaView style={styles.kap} role="main">
       <Text style={styles.baslik}>GörevApp</Text>
       <View style={styles.satir}>
         <TextInput
